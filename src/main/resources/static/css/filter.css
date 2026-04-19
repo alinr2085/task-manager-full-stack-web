@@ -1,0 +1,55 @@
+body {
+    font-family: sans-serif;
+    background-color: rgb(239, 240, 243);
+}
+
+.container {
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+
+    .miniBox {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+
+    }
+
+    .timeFilter {
+        padding: 10px;
+
+        h3 {
+            font-weight: bold;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        label {
+            font-weight: lighter;
+            margin-right: 0;
+        }
+
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    .blue-btn {
+        width: 90px;
+        height: 40px;
+        padding: 5px;
+        font-weight: bold;
+        font-size: 16px;
+        border-radius: 10px;
+        margin-top: 20px;
+        background-color: #072be6;
+        color: white;
+        border: 1px solid #072be6;
+        box-shadow: 0 2px 3px rgba(11, 84, 230, 0.65);
+    }
+
+}
+
+
+
